@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>العاصمة - الدعم والتواصل</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2DD4BF 0%, #10B981 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+            padding: 40px;
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #2DD4BF, #10B981, #059669);
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #3B82F6, #1D4ED8);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #1F2937;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            color: #6B7280;
+            margin-bottom: 40px;
+            font-size: 16px;
+        }
+
+        .social-links {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .social-link::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.3s ease;
+        }
+
+        .social-link:hover::before {
+            left: 100%;
+        }
+
+        .social-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        .whatsapp {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+        }
+
+        .twitter {
+            background: linear-gradient(135deg, #1DA1F2, #0d8bd9);
+        }
+
+        .instagram {
+            background: linear-gradient(135deg, #E4405F, #C13584, #833AB4);
+        }
+
+        .email {
+            background: linear-gradient(135deg, #EA4335, #D33B2C);
+        }
+
+        .telegram {
+            background: linear-gradient(135deg, #0088CC, #006BB3);
+        }
+
+        .icon {
+            margin-left: 10px;
+            font-size: 20px;
+        }
+
+        .qr-section {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #E5E7EB;
+        }
+
+        .qr-code {
+            width: 200px;
+            height: 200px;
+            background: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            margin: 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #6B7280;
+        }
+
+        .qr-text {
+            color: #6B7280;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            .social-link {
+                padding: 12px 15px;
+                font-size: 14px;
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo pulse">ع</div>
+        <h1>العاصمة</h1>
+        <p class="subtitle">تواصل معنا عبر جميع المنصات</p>
+        
+        <div class="social-links">
+            <a href="https://wa.me/message/[رقم الواتساب]" class="social-link whatsapp" target="_blank">
+                <span class="icon">📱</span>
+                واتساب
+            </a>
+            
+            <a href="https://x.com/al3asmah2030?t=5tBJ6CfkWbX0PKLSI2g43w&s=09" class="social-link twitter" target="_blank">
+                <span class="icon">🐦</span>
+                تويتر (X)
+            </a>
+            
+            <a href="https://www.instagram.com/al3asmah2030?utm_source=qr&igsh=MXVueGRuZjRnaGU2dA==" class="social-link instagram" target="_blank">
+                <span class="icon">📷</span>
+                إنستجرام
+            </a>
+            
+            <a href="mailto:al3asmah2030@gmail.com" class="social-link email">
+                <span class="icon">✉️</span>
+                البريد الإلكتروني
+            </a>
+            
+            <a href="https://t.me/al3asmah" class="social-link telegram" target="_blank">
+                <span class="icon">✈️</span>
+                تلجرام
+            </a>
+        </div>
+        
+        <div class="qr-section">
+            <h3 style="color: #1F2937; margin-bottom: 15px;">رمز QR للتواصل السريع</h3>
+            <div class="qr-code">
+                <div style="text-align: center;">
+                    <div style="font-size: 48px; margin-bottom: 10px;">📱</div>
+                    <p>امسح الرمز للوصول<br>إلى جميع روابط التواصل</p>
+                </div>
+            </div>
+            <p class="qr-text">يمكنك مسح هذا الرمز بكاميرا هاتفك للوصول المباشر</p>
+        </div>
+        
+        <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #E5E7EB; color: #6B7280; font-size: 12px;">
+            © 2025 العاصمة - جميع الحقوق محفوظة
+        </div>
+    </div>
+
+    <script>
+        // إضافة تأثيرات تفاعلية
+        document.addEventListener('DOMContentLoaded', function() {
+            const socialLinks = document.querySelectorAll('.social-link');
+            
+            socialLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    // إضافة تأثير النقر
+                    this.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+            
+            // تأثير الظهور التدريجي
+            const container = document.querySelector('.container');
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(30px)';
+            
+            setTimeout(() => {
+                container.style.transition = 'all 0.6s ease';
+                container.style.opacity = '1';
+                container.style.transform = 'translateY(0)';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
